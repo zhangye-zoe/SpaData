@@ -1,0 +1,26 @@
+# Keep bulk data, local manifests and credentials outside Git.
+data/
+raw/
+standardized/
+derived/
+references/
+logs/
+manifests/
+.local/
+.env
+.env.*
+!.env.example
+*.svs
+*.ndpi
+*.tif
+*.tiff
+*.h5ad
+*.h5
+*.parquet
+*.zarr/
+*.zip
+*.tar
+*.tar.gz
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

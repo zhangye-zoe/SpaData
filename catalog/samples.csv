@@ -1,0 +1,1 @@
+sample_id,study_id,patient_id,specimen_id,original_sample_id,source_sample_url,species,organ,organ_ontology_id,tissue,disease,disease_ontology_id,disease_state,preparation,section_index,has_he,has_cell_mask,has_cell_type,has_tissue_mask,status,notes
